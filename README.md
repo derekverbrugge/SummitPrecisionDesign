@@ -6,7 +6,7 @@ Independent web development, graphic design, and digital marketing studio led by
 - `index.html`: responsive, accessible studio landing page with a portfolio showcase and structured data.
 - `header.html` and `footer.html`: shared navigation fragments, with static fallback markup in the homepage.
 - `styles.css` and `script.js`: lightweight responsive layout and progressive enhancement.
-- `mountain-hero.webp`: optimized copy of the existing White Horse Ledge image, credited to Cecilio Ricardo, USDA Forest Service ([source](https://commons.wikimedia.org/wiki/File:WhiteHorseLedge-WhiteMountain-May2021-012_(51250573997).jpg)).
+- `Assets/Backgrounds/`: all seven original public-domain landscapes in responsive WebP, with descriptive filenames and [source credits](Assets/Backgrounds/README.md).
 - `derek-portrait.webp`: web-optimized copy of the existing portrait asset.
 - `sitemap.xml`, `robots.txt`, `llms.txt`, `llms-full.txt`: discovery files.
 
