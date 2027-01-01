@@ -1,11 +1,5 @@
-# Summit Precision Design
+# SummitPrecisionDesign
 
-> Independent web development, visual design and digital marketing studio led by Derek Verbrugge in Manchester, New Hampshire and serving clients remotely.
+- [Summit Precision Design | Web Design & Development in New Hampshire](https://derekverbrugge.github.io/SummitPrecisionDesign/)
 
-- [Home and selected work](https://derekverbrugge.github.io/SummitPrecisionDesign/#work)
-- [Web development, brand design, and SEO services](https://derekverbrugge.github.io/SummitPrecisionDesign/#services)
-- [Design approach](https://derekverbrugge.github.io/SummitPrecisionDesign/#approach)
-- [About Derek and certifications](https://derekverbrugge.github.io/SummitPrecisionDesign/#about)
-- [Project inquiries](https://derekverbrugge.github.io/SummitPrecisionDesign/#contact)
-- [Personal portfolio](https://derekverbrugge.com/)
-- [Full overview](https://derekverbrugge.github.io/SummitPrecisionDesign/llms-full.txt)
+[Full text](https://derekverbrugge.github.io/SummitPrecisionDesign/llms-full.txt)
