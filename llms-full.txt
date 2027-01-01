@@ -1,31 +1,84 @@
-# Summit Precision Design
+# SummitPrecisionDesign
+
+## Summit Precision Design | Web Design & Development in New Hampshire
 Source: https://derekverbrugge.github.io/SummitPrecisionDesign/
 
-Summit Precision Design is Derek Verbrugge’s independent Manchester, New Hampshire web design and development studio. Responsive websites, landing pages, visual identity, SEO and digital marketing for businesses and organizations.
-
-## Services
-Web design and development: responsive websites, landing pages, HTML, CSS, JavaScript, WordPress and Elementor, accessible interfaces, integrations.
-Brand and visual design: logos, visual identity, typography, Figma design, marketing graphics and content.
-SEO and digital marketing: technical SEO, metadata, structured data, indexing setup, content strategy, analytics, accessibility and performance audits.
-
-## Selected projects
-- [MichaelRohan.com](https://michaelrohan.com/) — Professional website. Multi-page professional portfolio with custom art direction, responsive layouts, structured metadata and clear résumé navigation.
-- [Derek’s Detailing](https://derekverbrugge.github.io/DereksDetailing/) — Local service website. Branded service website with transparent pricing, a responsive service menu and an interactive estimate calculator.
-- [Vision Campaign](https://derekverbrugge.github.io/VisionCampaignTemplate/) — Website template. A reusable campaign template demonstrating typography, content hierarchy and an adaptable responsive visual system.
-- [SiteGauge.net](https://sitegauge.net/) — Business website. Review management and reputation-audit site with focused service messaging, an inquiry flow and responsive design.
-- [Derek4NH](https://www.derek4nh.com/) — Responsive campaign website. Distinct visual identity, issue-page architecture and responsive portrait treatments across desktop and mobile.
-- [OnTheWrongTrack](https://derekverbrugge.github.io/OnTheWrongTrack.com/) — Graphic design & development. Original locomotive liveries and railway graphics presented through a responsive, searchable design gallery.
-
-## Approach
-Understand honestly: clarify goals, audience and constraints. Distill clearly: prioritize content and design. Build precisely: develop responsive, maintainable experiences. Review and refine: test layouts, interactions, accessibility and performance, and explain tradeoffs.
-
-## About
-Derek Verbrugge is an independent digital designer and software developer based in Manchester, NH; work combines development, graphic design, digital marketing and computer engineering studies. Google Analytics, Google Ads Search and HubSpot Digital Marketing certifications. Explore his professional portfolio at https://derekverbrugge.com/.
-
-## Contact
-Email derekverbrugge@gmail.com for project inquiries. Include your goal, audience, current website or brand materials, desired features, timeline and budget. LinkedIn: https://www.linkedin.com/in/derekverbrugge. Upwork: https://www.upwork.com/freelancers/~018de5d03dc9ad57a5?mp_source=share
-
-## Landscape photography
-Seven restored public-domain landscape photos, hosted locally as optimized WebP backgrounds. Source credits are accessible in the site footer.
-
-The dark studio layout places the transparent profile portrait flush with the bottom of the About section.
+Web development · Design · Digital marketing
+Clarity built
+for the climb.
+Thoughtful websites, confident brands, and digital experiences that turn complex ideas into clear next steps.
+Discuss your project Explore selected work
+Independent studio in Manchester, New Hampshire · Working remotely
+Selected work
+Built with purpose.
+Real projects, distinct visual identities, and responsive experiences designed around what each audience needs.
+Professional website
+MichaelRohan.com
+Multi-page professional portfolio with custom art direction, responsive layouts, structured metadata and clear résumé navigation. Open project ↗
+Local service website
+Derek’s Detailing
+Branded service website with transparent pricing, a responsive service menu and an interactive estimate calculator. Open project ↗
+Website template
+Vision Campaign
+A reusable campaign template demonstrating typography, content hierarchy and an adaptable responsive visual system. Open project ↗
+Business website
+SiteGauge.net
+Review management and reputation-audit site with focused service messaging, an inquiry flow and responsive design. Open project ↗
+Responsive campaign website
+Derek4NH
+Distinct visual identity, issue-page architecture and responsive portrait treatments across desktop and mobile. Open project ↗
+Graphic design & development
+OnTheWrongTrack
+Original locomotive liveries and railway graphics presented through a responsive, searchable design gallery. Open project ↗
+More work View Derek’s full portfolio ↗
+Services
+What we can build together.
+Start with a new website, improve an existing one, or develop a visual and marketing system that works consistently across channels.
+Web design & development
+Fast, mobile-responsive websites designed for people and built to be maintained.
+Business websites and landing pages
+Custom HTML, CSS and JavaScript
+WordPress and Elementor
+Responsive interfaces and integrations Discuss a website →
+Brand & visual design
+Clear visual systems that make your organization recognizable and easier to understand.
+Logos and visual identity
+Typography, colors and layout systems
+Figma design and interface prototypes
+Marketing graphics and digital content Explore design work ↗
+SEO & digital marketing
+Build a stronger foundation for search visibility, user experience, and measurable campaigns.
+Technical SEO and metadata
+Structured data and indexing setup
+Landing-page and content strategy
+Analytics, accessibility and performance audits Discuss an improvement →
+Already have a website? Start with an audit of its structure, mobile experience, search visibility and conversion paths, then decide what is worth improving. Request an audit →
+The approach
+Complexity belongs underneath.
+Good design should make the important things easier to understand. Research and technology can be sophisticated; the customer’s experience should not be. Start with the problem
+Understand honestly.
+Clarify the audience, objectives, constraints and questions customers need answered before making design decisions.
+Distill clearly.
+Develop a content hierarchy, visual direction and responsive design that make the next action easier to find.
+Build precisely.
+Implement the design with maintainable code, accessible semantics, search metadata and performance in mind.
+Review and refine.
+Test mobile layouts, navigation, meaningful interactions, accessibility and performance; explain tradeoffs and hand over what you need to maintain the site.
+The designer behind Summit
+Creative thinking.
+Technical foundation.
+I’m Derek Verbrugge, an independent digital designer and software developer based in Manchester, New Hampshire.
+My work brings together web development, digital marketing, graphic design, computer engineering studies, and a practical understanding of how people navigate information. I believe an effective website should be clean, concise, fluid and intuitive—not simply attractive. Personal portfolio ↗ GitHub ↗
+Professional certifications
+Google Analytics ↗
+Google Ads Search ↗
+HubSpot Digital Marketing ↗
+Start a project
+What are you trying to accomplish?
+Tell me about your business or organization, the audience you want to reach, and what you want your next website or design to do. Email about a project Hire on Upwork Connect on LinkedIn ↗
+Useful details to include
+Your goal and intended audience
+Existing website or brand materials
+Features, content and deliverables
+Approximate timeline and budget
+No need for a finished brief. We can start with the problem.

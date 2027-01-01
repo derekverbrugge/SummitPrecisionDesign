@@ -1,5 +1,3 @@
 User-agent: *
 Allow: /
-Disallow: /header.html
-Disallow: /footer.html
 Sitemap: https://derekverbrugge.github.io/SummitPrecisionDesign/sitemap.xml
