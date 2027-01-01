@@ -18,10 +18,21 @@
     try{const response=await fetch(path);if(response.ok)element.innerHTML=await response.text();}catch{/* Static fallback remains usable. */}
   })).then(()=>{initializeNavigation();updateYear();});
   const more=document.getElementById("more-projects");
-  const extras=[...document.querySelectorAll("[data-extra]")];
-  if(more && extras.length){
-    extras.forEach(card=>card.hidden=true);
+  const cards=[...document.querySelectorAll("#work-grid .project-card")];
+  const twoColumns=window.matchMedia("(min-width:571px) and (max-width:1000px)");
+  if(more && cards.length){
+    const render=()=>{
+      const expanded=more.getAttribute("aria-expanded")==="true";
+      const limit=twoColumns.matches?2:3;
+      cards.forEach((card,index)=>card.hidden=!expanded&&index>=limit);
+      more.textContent=expanded?"Show less":"More work";
+    };
     more.hidden=false;
-    more.addEventListener("click",()=>{const expanded=more.getAttribute("aria-expanded")!=="true";extras.forEach(card=>card.hidden=!expanded);more.setAttribute("aria-expanded",String(expanded));more.textContent=expanded?"Show less":"More work";});
+    more.addEventListener("click",()=>{
+      more.setAttribute("aria-expanded",String(more.getAttribute("aria-expanded")!=="true"));
+      render();
+    });
+    twoColumns.addEventListener("change",render);
+    render();
   }
 })();
