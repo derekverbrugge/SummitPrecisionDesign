@@ -1,222 +1,27 @@
-/* ==========================================================
-   COMPONENT LOADER
-========================================================== */
-
-async function loadComponent(elementId, file) {
-
-  const element =
-    document.getElementById(elementId);
-
-  if (!element) return;
-
-
-  try {
-
-    const response =
-      await fetch(file, { cache: "no-cache" });
-
-    if (!response.ok) {
-
-      throw new Error(
-        `Could not load ${file}`
-      );
-
-    }
-
-    element.innerHTML =
-      await response.text();
-
-  } catch (error) {
-
-    console.error(
-      "Component loading error:",
-      error
-    );
-
+(() => {
+  document.documentElement.classList.add("js");
+  const initializeNavigation = () => {
+    const toggle = document.querySelector(".menu-toggle");
+    const nav = document.getElementById("primary-navigation");
+    if (!toggle || !nav || toggle.dataset.initialized) return;
+    toggle.dataset.initialized = "true";
+    const close = () => { nav.classList.remove("is-open"); toggle.setAttribute("aria-expanded","false"); };
+    toggle.addEventListener("click", () => { const open=toggle.getAttribute("aria-expanded")!=="true"; nav.classList.toggle("is-open",open); toggle.setAttribute("aria-expanded",String(open)); });
+    nav.querySelectorAll("a").forEach(link=>link.addEventListener("click",close));
+    document.addEventListener("keydown",event=>{ if(event.key==="Escape"&&toggle.getAttribute("aria-expanded")==="true"){close();toggle.focus();} });
+  };
+  const updateYear=()=>{const year=document.getElementById("copyright-year");if(year)year.textContent=new Date().getFullYear();};
+  initializeNavigation(); updateYear();
+  Promise.all([["site-header","header.html"],["site-footer","footer.html"]].map(async ([id,path])=>{
+    const element=document.getElementById(id);
+    if(!element)return;
+    try{const response=await fetch(path);if(response.ok)element.innerHTML=await response.text();}catch{/* Static fallback remains usable. */}
+  })).then(()=>{initializeNavigation();updateYear();});
+  const more=document.getElementById("more-projects");
+  const extras=[...document.querySelectorAll("[data-extra]")];
+  if(more && extras.length){
+    extras.forEach(card=>card.hidden=true);
+    more.hidden=false;
+    more.addEventListener("click",()=>{const expanded=more.getAttribute("aria-expanded")!=="true";extras.forEach(card=>card.hidden=!expanded);more.setAttribute("aria-expanded",String(expanded));more.textContent=expanded?"Show less":"More work";});
   }
-
-}
-
-
-/* ==========================================================
-   COPYRIGHT
-========================================================== */
-
-function setCopyrightYear() {
-
-  const year =
-    document.getElementById(
-      "copyright-year"
-    );
-
-  if (!year) return;
-
-  year.textContent =
-    new Date().getFullYear();
-
-}
-
-
-/* ==========================================================
-   MOBILE NAVIGATION
-========================================================== */
-
-function initializeNavigation() {
-
-  const menuButton =
-    document.querySelector(
-      ".menu-toggle"
-    );
-
-  const navigation =
-    document.querySelector(
-      ".primary-navigation"
-    );
-
-
-  if (!menuButton || !navigation) {
-    return;
-  }
-
-
-  menuButton.addEventListener(
-    "click",
-    () => {
-
-      const isOpen =
-        navigation.classList.toggle(
-          "open"
-        );
-
-      menuButton.classList.toggle(
-        "active",
-        isOpen
-      );
-
-      menuButton.setAttribute(
-        "aria-expanded",
-        String(isOpen)
-      );
-
-    }
-  );
-
-
-  navigation
-    .querySelectorAll("a")
-    .forEach(link => {
-
-      link.addEventListener(
-        "click",
-        () => {
-
-          navigation.classList.remove(
-            "open"
-          );
-
-          menuButton.classList.remove(
-            "active"
-          );
-
-          menuButton.setAttribute(
-            "aria-expanded",
-            "false"
-          );
-
-        }
-      );
-
-    });
-
-}
-
-
-/* ==========================================================
-   SMOOTH SCROLLING
-========================================================== */
-
-function initializeSmoothScrolling() {
-
-  document
-    .querySelectorAll(
-      'a[href^="#"]'
-    )
-    .forEach(link => {
-
-      link.addEventListener(
-        "click",
-        event => {
-
-          const targetId =
-            link.getAttribute("href");
-
-          if (
-            !targetId ||
-            targetId === "#"
-          ) {
-            return;
-          }
-
-
-          const target =
-            document.querySelector(
-              targetId
-            );
-
-          if (!target) return;
-
-
-          event.preventDefault();
-
-
-          target.scrollIntoView({
-            behavior: "smooth",
-            block: "start"
-          });
-
-        }
-      );
-
-    });
-
-}
-
-
-/* ==========================================================
-   INITIALIZE
-========================================================== */
-
-async function initializeSite() {
-
-  await Promise.all([
-
-    loadComponent(
-      "site-header",
-      "header.html"
-    ),
-
-    loadComponent(
-      "site-footer",
-      "footer.html?v=20261124-2"
-    )
-
-  ]);
-
-
-  setCopyrightYear();
-
-  initializeNavigation();
-
-  initializeSmoothScrolling();
-
-}
-
-
-/* ==========================================================
-   START
-========================================================== */
-
-document.addEventListener(
-  "DOMContentLoaded",
-  initializeSite
-);
+})();
